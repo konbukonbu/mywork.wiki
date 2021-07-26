@@ -1,4 +1,11 @@
 ## ブランチの使い方を覚えるっちゅうねん。
+### RSSリーダを使って、リポジトリ更新を把握する方法
+* https://www.asobou.co.jp/blog/life/rss-2
+  * 結局ここを最初に読んで理解しないといけない。
+* https://softantenna.com/wp/software/rss-subscription-extension/
+  * Chromeの拡張は、RSSリーダへの登録を補助するものであって、RSSリーダそのものではない。まずここを理解しないといけなかった。
+* https://a244.hateblo.jp/entry/2017/09/24/101922
+  * GitHubのダッシュボードにRSSリーダに登録する専用リンクがあるらしい
 ### 中央リポジトリでブランチ作って変更をマージするやりかた
 * 以下が超わかりやすい
 * http://jazzmaster0601.hatenablog.com/entry/2014/12/08/193202
