@@ -7,3 +7,5 @@
 　- 全体の動き
 　- クライアント側
 　- サーバ側
+・googleauthenticatorを使っていて端末なくした時とか、、、
+https://xn--w8jujjc5c2a6sr40y.com/%E3%83%90%E3%82%A4%E3%83%8A%E3%83%B3%E3%82%B9%EF%BD%9C%EF%BC%92%E6%AE%B5%E9%9A%8E%E8%AA%8D%E8%A8%BC%E3%82%92%E7%84%A1%E3%81%8F%E3%81%97%E3%81%9F%E3%83%BB%E7%B4%9B%E5%A4%B1%E3%81%97%E3%81%9F%E5%A0%B4/#i-2
