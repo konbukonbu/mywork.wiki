@@ -1,5 +1,5 @@
 
-* ## リポジトリの紹介
+* ## リポジトリの紹介　🛢
 > * [YorozuyaTool](https://github.com/konbukonbu/mywork/tree/master/YorozuyaTool) 便利ツールを格納する...まだ1個しかないけど(;´Д`A ```
 > * [HelloWorld](https://github.com/konbukonbu/mywork/tree/master/HelloWorld) 備忘メモのためのPGコード断片
 > * [Java100Nock](https://github.com/konbukonbu/mywork/tree/master/Java100Nock) 自主練用のJava100本ノック
