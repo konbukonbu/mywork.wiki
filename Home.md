@@ -7,7 +7,7 @@
 > * [PracticeWebApp](https://github.com/konbukonbu/mywork/tree/master/PracticeWebApp) 独自で作成した課題用WEBアプリ
 > * [SpringBootHelloWorld/HelloWorldSpringBoot](https://github.com/konbukonbu/mywork/tree/master/SpringBootHelloWorld/HelloWorldSpringBoot)　BootCamm的に 脳みそを鍛えるための自主練用のSpringBootアプリ
 
-* ## 拙者は何者か🐧
+* ## 拙者は何者か　→🐧ｵｲﾗ
 > * ニックネーム：あっちー
  > > * 暑がり、冬以外は大体汗をかいている(;´Д`A `````````````````````
 
