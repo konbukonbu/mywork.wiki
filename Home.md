@@ -1,4 +1,3 @@
-**そろそろ真面目にwikiを書くぞよ(;´Д`A ```**
 
 * ## リポジトリの紹介
 > * [YorozuyaTool](https://github.com/konbukonbu/mywork/tree/master/YorozuyaTool) 便利ツールを格納する...まだ1個しかないけど(;´Д`A ```
