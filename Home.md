@@ -13,5 +13,5 @@
 
 > * 職業：某SIerに勤めるSEで、デバッグ一筋13年㊚
 > * 分野：Javaアプリケーションのバックエンド開発💻💻
-> * ペンギン愛好家、ペンギンのシャツを着るくらいには🐧🐧
+> * ペンギン愛好家、ペンギンのシャツを着るくらいには🐧🐧=33
  > > * [Tシャツ](https://www.amazon.co.jp/%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF%E3%83%BC-Sudo-Linux-%E3%83%9A%E3%83%B3%E3%82%AE%E3%83%B3-%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9E%E3%83%BC/dp/B09HK62DJV/ref=asc_df_B09HK62DJV/?tag=jpgo-22&linkCode=df0&hvadid=609471394967&hvpos=&hvnetw=g&hvrand=2594340843539468311&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1009341&hvtargid=pla-1683940162731&psc=1&th=1&psc=1)
